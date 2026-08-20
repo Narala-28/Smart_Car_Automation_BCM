@@ -1,0 +1,17 @@
+relay_index,esp32_gpio,function
+0,23,FL Window UP
+1,22,FL Window DOWN
+2,21,FR Window UP
+3,19,FR Window DOWN
+4,18,RL Window UP
+5,5,RL Window DOWN
+6,17,RR Window UP
+7,16,RR Window DOWN
+8,4,Engine START
+9,32,Engine STOP
+10,14,AC
+11,15,Cabin Light
+12,25,Central Lock
+13,26,Central Unlock
+14,27,Horn
+15,33,Hazard
